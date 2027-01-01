@@ -1,3 +1,8 @@
+# Contributors
+* Shreyas Gowda S M
+* Sudharshan S
+* Tarun R N
+
 # CrowdVision AI - AI based stampede-risk estimation
 
 React (Vite + Tailwind + Recharts) frontend + Flask backend. The backend runs the pipeline of the four notebooks:
